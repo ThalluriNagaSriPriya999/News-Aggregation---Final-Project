@@ -1,0 +1,57 @@
+/* ── App-Level Overrides (dark theme) ── */
+
+/* Smooth page transitions */
+main {
+  animation: pageEnter 0.3s ease-out;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Category Filter (used by CategoryFilter component) ── */
+.category-filter {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.category-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: rgba(19, 47, 76, 0.6);
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(144, 202, 249, 0.1);
+}
+
+.category-btn:hover {
+  background: rgba(144, 202, 249, 0.1);
+  color: #90caf9;
+  border-color: rgba(144, 202, 249, 0.3);
+}
+
+.category-btn.active {
+  background: linear-gradient(135deg, #90caf9, #42a5f5);
+  color: #0a1929;
+  font-weight: 700;
+  border-color: transparent;
+}
+
+/* ── Selection Colors ── */
+::selection {
+  background: rgba(144, 202, 249, 0.3);
+  color: #fff;
+}

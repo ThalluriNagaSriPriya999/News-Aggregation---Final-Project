@@ -1,0 +1,19 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 21 modules transformed.
+[31mΓ£ù[39m Build failed in 330ms
+[31merror during build:
+[31m[vite]: Rollup failed to resolve import "@mui/icons-material/Refresh" from "C:/Users/satya/Downloads/FinalProject News Aggregation (2)/FinalProject News Aggregation/FinalProject News Aggregation/src/pages/CategoryPage.jsx".
+This is most likely unintended because it can break your application at runtime.
+If you do want to externalize this module explicitly add it to
+`build.rollupOptions.external`[31m
+    at viteLog (file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/vite/dist/node/chunks/config.js:33635:57)
+    at file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/vite/dist/node/chunks/config.js:33669:73
+    at onwarn (file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/@vitejs/plugin-react/dist/index.js:76:7)
+    at file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/vite/dist/node/chunks/config.js:33669:28
+    at onRollupLog (file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/vite/dist/node/chunks/config.js:33664:63)
+    at onLog (file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/vite/dist/node/chunks/config.js:33467:4)
+    at file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/rollup/dist/es/shared/node-entry.js:20981:32
+    at Object.logger [as onLog] (file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/rollup/dist/es/shared/node-entry.js:22968:9)
+    at ModuleLoader.handleInvalidResolvedId (file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/rollup/dist/es/shared/node-entry.js:21712:26)
+    at file:///C:/Users/satya/Downloads/FinalProject%20News%20Aggregation%20(2)/FinalProject%20News%20Aggregation/FinalProject%20News%20Aggregation/node_modules/rollup/dist/es/shared/node-entry.js:21670:26[39m
